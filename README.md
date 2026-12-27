@@ -55,6 +55,15 @@ O resultado pode mudar com o tempo; os relatórios mostram o atual.
 
 Requisitos: Windows 11 de 64 bits. Não precisa instalar o .NET. A interface é só em português.
 
+## Encontrou um problema?
+
+Conte em **[Issues](https://github.com/flviops/acelerador-pc/issues/new)** (precisa de conta gratuita no GitHub). Ajuda saber:
+
+- a versão do programa, que aparece na tela Sobre, e se é a instalada ou a portátil;
+- o que você fez, o que esperava e o que aconteceu.
+
+Os relatos são públicos: antes de enviar imagens ou textos, retire nomes, pastas pessoais e outros dados seus. Sugestões também são bem-vindas.
+
 ## Privacidade
 
 O programa não envia seu nome, seus arquivos nem estatísticas de uso. Ele consulta a internet quando você clica em Procurar em Drivers (vai o código do modelo das peças, sem número de série) e em Atualizações de programas (pelo WinGet, da Microsoft). Páginas da Web, inclusive a de doação, só abrem quando você clica.
@@ -78,4 +87,4 @@ Projeto independente, sem vínculo com a Microsoft. Windows é marca da Microsof
 
 Acelerador PC is a free Windows 11 tool that uninstalls programs and their leftovers, cleans junk files and manages startup items. **The interface is in Portuguese only.** It shows what it will do, acts only after you confirm, and logs every result.
 
-Some actions cannot be undone, and the program is new and has been used on a single computer: back up important files first. It is not digitally signed, so check the SHA-256 listed in each [release](https://github.com/flviops/acelerador-pc/releases/latest). VirusTotal reports for 2.2.0 (2026-12-27): [portable](https://www.virustotal.com/gui/file/187dde7e23184f39391c65ec3475e4612df2bf5a02a2c6b6893bc1b1974fb329), 0 of 64 engines; [installer](https://www.virustotal.com/gui/file/1f5f0dfc833091d5015b09f34487dbc03ae4995bcd855e9c5f5f3b441eca4f94), 1 of 59 (DeepInstinct), which we believe is a false positive. Not affiliated with Microsoft. If it helps you, you can [donate with PayPal](https://www.paypal.com/donate/?business=KS4RM7ZP3CCGA&no_recurring=0&currency_code=USD).
+Some actions cannot be undone, and the program is new and has been used on a single computer: back up important files first. It is not digitally signed, so check the SHA-256 listed in each [release](https://github.com/flviops/acelerador-pc/releases/latest). VirusTotal reports for 2.2.0 (2026-12-27): [portable](https://www.virustotal.com/gui/file/187dde7e23184f39391c65ec3475e4612df2bf5a02a2c6b6893bc1b1974fb329), 0 of 64 engines; [installer](https://www.virustotal.com/gui/file/1f5f0dfc833091d5015b09f34487dbc03ae4995bcd855e9c5f5f3b441eca4f94), 1 of 59 (DeepInstinct), which we believe is a false positive. Found a problem? [Open an issue](https://github.com/flviops/acelerador-pc/issues/new); issues are public, so leave out personal data. Not affiliated with Microsoft. If it helps you, you can [donate with PayPal](https://www.paypal.com/donate/?business=KS4RM7ZP3CCGA&no_recurring=0&currency_code=USD).
