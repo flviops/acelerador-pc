@@ -1,0 +1,79 @@
+﻿TERMOS DE USO DO ACELERADORWINDOWS
+
+© 2026 Flávio P Silva. Todos os direitos reservados.
+Programa de computador protegido pela Lei nº 9.609/1998 (Lei do Software) e pela
+Lei nº 9.610/1998 (Direitos Autorais).
+
+Ao instalar ou usar o AceleradorWindows, você concorda com estes termos.
+
+1. USO GRATUITO
+O AceleradorWindows é gratuito. Você pode usá-lo em quantos computadores quiser,
+para fins pessoais ou profissionais. O software é licenciado, não vendido; a
+propriedade intelectual continua com o titular.
+
+2. DOAÇÃO
+O programa pode pedir uma doação opcional. A doação é voluntária, não é uma
+compra e não dá direito a suporte, recursos extras ou garantia. Todos os recursos
+funcionam sem doação.
+
+3. REDISTRIBUIÇÃO
+Você pode copiar e repassar o programa a outras pessoas, de graça, desde que
+entregue o pacote original completo e sem alteração, com estes termos e a pasta
+"legal".
+
+4. O QUE NÃO É PERMITIDO
+Salvo autorização por escrito do titular, você não pode:
+  a) vender, alugar ou cobrar de qualquer forma pelo programa;
+  b) distribuir o programa alterado, ou junto com outro software que se instale
+     sem o conhecimento de quem o recebe;
+  c) descompilar, desmontar ou fazer engenharia reversa do programa, exceto na
+     medida em que a lei ou as licenças dos componentes de terceiros (item 5)
+     expressamente o permitam;
+  d) remover ou alterar avisos de direitos autorais e de licença;
+  e) usar o programa em computador que não seja seu sem autorização de quem
+     responde por ele.
+
+5. COMPONENTES DE TERCEIROS
+O programa inclui o .NET, da Microsoft e de colaboradores, regido pelas suas
+próprias licenças, listadas em TERCEIROS.txt. Estes termos não restringem os
+direitos que essas licenças lhe garantem, e você também concorda com elas quanto
+a esses componentes. As limitações do item 8 valem também em favor dos
+fornecedores deles.
+
+6. O QUE O PROGRAMA ALTERA
+O programa desinstala programas, apaga arquivos e muda configurações do Windows,
+sempre depois da sua escolha e confirmação. Parte dessas ações não tem como ser
+desfeita: a tela avisa antes. Você é responsável pelo que marca e confirma.
+Mantenha cópia de segurança dos seus arquivos importantes.
+
+7. PRIVACIDADE
+O programa não envia seu nome, seus arquivos nem estatísticas de uso ao titular.
+Ele usa a internet nestes casos:
+  a) Drivers, quando você clica em "Procurar": envia ao Catálogo da Microsoft o
+     código do modelo de cada peça e, em computador Lenovo, pede à Lenovo a lista
+     do modelo do computador, sem número de série; também consulta o Windows Update;
+  b) Atualizações de programas, quando você clica em "Procurar" ou atualiza: usa o
+     WinGet, da Microsoft, com as regras dele;
+  c) páginas que você manda abrir (fabricante, pesquisa, loja, doação): abrem no seu
+     navegador, com a política de privacidade de cada site.
+O histórico, os registros e as preferências ficam no seu computador, em
+%LOCALAPPDATA%\AceleradorWindows (na versão portátil, na pasta "dados", ao lado do
+programa). O que foi retirado com autorização de administrador fica guardado em
+%ProgramData%\AceleradorWindows e no Registro do Windows, para poder ser
+desfeito. Desinstalar o programa não apaga esses dados.
+
+8. SEM GARANTIA
+O programa é fornecido gratuitamente e como está, sem garantia de qualquer tipo.
+O titular não garante que ele atenda a finalidades específicas nem que funcione
+sem interrupções ou erros e, na medida permitida pela lei, não responde por danos
+diretos ou indiretos, lucros cessantes ou perda de dados.
+
+9. MARCAS
+Windows, Microsoft e os demais nomes citados pertencem aos seus donos. O programa
+é independente: não é da Microsoft nem de outro fabricante, e não tem vínculo,
+patrocínio ou aprovação deles.
+
+10. LEI APLICÁVEL
+Estes termos são regidos pelas leis da República Federativa do Brasil, sem
+prejuízo dos direitos que a lei do seu país lhe garanta e que não possam ser
+afastados por contrato.

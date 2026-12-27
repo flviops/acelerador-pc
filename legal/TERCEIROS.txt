@@ -1,0 +1,25 @@
+﻿COMPONENTES DE TERCEIROS DO ACELERADORWINDOWS
+
+O AceleradorWindows (© 2026 Flávio P Silva) usa os componentes abaixo, cada um
+regido pela sua própria licença. Os textos estão na pasta "licencas", junto a
+este arquivo. Todos vão sem modificação.
+
+.NET 10.0.16, com WPF e Windows Forms (base do programa e da interface)
+  © .NET Foundation e colaboradores. Licença: MIT (licencas/dotnet-MIT.txt), exceto
+  os arquivos listados a seguir. Partes de outros autores incluídas no .NET:
+  licencas/dotnet-avisos-de-terceiros.txt.
+  Código-fonte: https://github.com/dotnet/dotnet
+
+Arquivos do .NET sob a licença Microsoft .NET Library
+(licencas/dotnet-library-license.txt):
+  coreclr.dll, PresentationNative_cor3.dll, vcruntime140_cor3.dll e
+  wpfgfx_cor3.dll. © Microsoft Corporation.
+
+D3DCompiler_47_cor3.dll, sob a licença do Windows SDK
+(https://learn.microsoft.com/legal/windows-sdk/license). © Microsoft Corporation.
+
+Fonte dessa divisão:
+https://github.com/dotnet/core/blob/main/license-information-windows.md
+
+O instalador é gerado com o Inno Setup 6, © Jordan Russell e Martijn Laan
+(https://jrsoftware.org/isinfo.php).

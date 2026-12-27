@@ -1,0 +1,74 @@
+# AceleradorWindows
+
+Programa gratuito para Windows 11 que desinstala programas, limpa arquivos inúteis e corrige o que deixa o computador pesado. Ele mostra antes o que vai fazer, só age depois da sua confirmação e registra cada resultado.
+
+**[⬇ Baixe a versão mais recente](https://github.com/flviops/acelerador-windows/releases/latest)** · [English](#english)
+
+![Ferramentas do Windows, reunidas em uma tela](imagens/ferramentas.png)
+
+![Limpador de Histórico, no tema escuro](imagens/historico.png)
+
+![Ajuda do programa](imagens/ajuda.png)
+
+## O que ele faz
+
+**Desinstalador**
+- Desinstala programas, um a um ou em fila, e procura as sobras: pastas, chaves do Registro, atalhos e tarefas.
+- Desinstalação Forçada, para quando o desinstalador do programa não existe ou falha.
+- Monitora uma instalação, para saber depois o que ela criou.
+- Remove aplicativos da loja e extensões de navegador.
+- Modo Caçador: aponte para uma janela e descubra de que programa ela é.
+
+**Ferramentas**
+- Gerenciador de Inicialização: desative o que abre junto com o Windows.
+- Limpador de Arquivos Inúteis e Limpador de Histórico (navegadores, Windows e Office).
+- Exclusão Irreversível e Removedor de Evidências, para dificultar a recuperação do que foi apagado. Em SSD não há garantia.
+- Atalhos para as ferramentas do próprio Windows.
+
+**Acelerador**
+- Limpeza de temporários e caches, restos de programas, plano de energia e efeitos visuais.
+- Drivers e atualizações de programas, por fontes oficiais: Windows Update, WinGet, Catálogo da Microsoft e Lenovo.
+- Indícios: aponta programas sem assinatura ou com memória que só cresce. São motivos de atenção, não um antivírus.
+
+## Antes de usar
+
+- **Leia a Descrição de cada item antes de marcar.** Parte das ações se desfaz pelo Histórico; outras não têm volta, como desinstalar um programa, esvaziar a Lixeira ou usar a Exclusão Irreversível. A tela avisa.
+- **Tenha cópia de segurança** do que é importante.
+- **O programa é novo e foi usado em um só computador.** Os testes automáticos passam, mas várias ações foram exercitadas só com arquivos, chaves e programas de teste. Entre elas estão a desinstalação de programas reais e as que pedem administrador. Comece pelo que pode ser desfeito e crie um ponto de restauração.
+- Ele não desativa o antivírus, o Firewall nem o Windows Update, e não faz "limpeza geral" do Registro.
+
+## Baixar e instalar
+
+Em **[Releases](https://github.com/flviops/acelerador-windows/releases/latest)**, escolha um dos dois:
+
+- **`AceleradorWindows-<versão>-instalador.exe`** (recomendado): instala em Arquivos de Programas e pede autorização de administrador.
+- **`AceleradorWindows-<versão>-portatil.zip`**: sem instalação. Descompacte a pasta inteira e abra `AceleradorWindows.exe`. Os dados ficam na própria pasta.
+
+**Aviso do Windows.** O programa não é assinado digitalmente, então o Windows pode mostrar *"O Windows protegeu o computador"*. Confira o SHA-256 do arquivo, publicado em cada versão, e clique em **Mais informações → Executar assim mesmo**.
+
+Requisitos: Windows 11 de 64 bits. Não precisa instalar o .NET. A interface é só em português.
+
+## Privacidade
+
+O programa não envia seu nome, seus arquivos nem estatísticas de uso. Ele consulta a internet quando você clica em Procurar em Drivers (vai o código do modelo das peças, sem número de série) e em Atualizações de programas (pelo WinGet, da Microsoft). Páginas da Web, inclusive a de doação, só abrem quando você clica.
+
+## Apoie o projeto
+
+O programa é gratuito e todos os recursos funcionam sem pagar. Se ele ajuda no seu computador, considere uma doação opcional:
+**[Doar pelo PayPal](https://www.paypal.com/donate/?business=KS4RM7ZP3CCGA&no_recurring=0&currency_code=USD)**
+
+## Termos
+
+Uso gratuito em quantos computadores quiser. Você pode repassar o pacote original, sem alteração e com a pasta `legal`. Não pode vender nem distribuir cópias alteradas. O código-fonte não é público. Termos completos em [legal/LICENCA.txt](legal/LICENCA.txt); componentes de terceiros em [legal/TERCEIROS.txt](legal/TERCEIROS.txt).
+
+Projeto independente, sem vínculo com a Microsoft. Windows é marca da Microsoft.
+
+© 2026 Flávio P Silva.
+
+---
+
+## English
+
+AceleradorWindows is a free Windows 11 tool that uninstalls programs and their leftovers, cleans junk files and manages startup items. **The interface is in Portuguese only.** It shows what it will do, acts only after you confirm, and logs every result.
+
+Some actions cannot be undone, and the program is new and has been used on a single computer: back up important files first. It is not digitally signed, so check the SHA-256 listed in each [release](https://github.com/flviops/acelerador-windows/releases/latest). Not affiliated with Microsoft. If it helps you, you can [donate with PayPal](https://www.paypal.com/donate/?business=KS4RM7ZP3CCGA&no_recurring=0&currency_code=USD).
