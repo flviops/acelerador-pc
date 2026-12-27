@@ -1,8 +1,8 @@
-# AceleradorWindows
+# Acelerador PC
 
 Programa gratuito para Windows 11 que desinstala programas, limpa arquivos inúteis e corrige o que deixa o computador pesado. Ele mostra antes o que vai fazer, só age depois da sua confirmação e registra cada resultado.
 
-**[⬇ Baixe a versão mais recente](https://github.com/flviops/acelerador-windows/releases/latest)** · [English](#english)
+**[⬇ Baixe a versão mais recente](https://github.com/flviops/acelerador-pc/releases/latest)** · [English](#english)
 
 ![Ferramentas do Windows, reunidas em uma tela](imagens/ferramentas.png)
 
@@ -39,10 +39,10 @@ Programa gratuito para Windows 11 que desinstala programas, limpa arquivos inút
 
 ## Baixar e instalar
 
-Em **[Releases](https://github.com/flviops/acelerador-windows/releases/latest)**, escolha um dos dois:
+Em **[Releases](https://github.com/flviops/acelerador-pc/releases/latest)**, escolha um dos dois:
 
-- **`AceleradorWindows-<versão>-instalador.exe`** (recomendado): instala em Arquivos de Programas e pede autorização de administrador.
-- **`AceleradorWindows-<versão>-portatil.zip`**: sem instalação. Descompacte a pasta inteira e abra `AceleradorWindows.exe`. Os dados ficam na própria pasta.
+- **`AceleradorPC-<versão>-instalador.exe`** (recomendado): instala em Arquivos de Programas e pede autorização de administrador.
+- **`AceleradorPC-<versão>-portatil.zip`**: sem instalação. Descompacte a pasta inteira e abra `AceleradorPC.exe`. Os dados ficam na própria pasta.
 
 **Aviso do Windows.** O programa não é assinado digitalmente, então o Windows pode mostrar *"O Windows protegeu o computador"*. Confira o SHA-256 do arquivo, publicado em cada versão, e clique em **Mais informações → Executar assim mesmo**.
 
@@ -69,6 +69,6 @@ Projeto independente, sem vínculo com a Microsoft. Windows é marca da Microsof
 
 ## English
 
-AceleradorWindows is a free Windows 11 tool that uninstalls programs and their leftovers, cleans junk files and manages startup items. **The interface is in Portuguese only.** It shows what it will do, acts only after you confirm, and logs every result.
+Acelerador PC is a free Windows 11 tool that uninstalls programs and their leftovers, cleans junk files and manages startup items. **The interface is in Portuguese only.** It shows what it will do, acts only after you confirm, and logs every result.
 
-Some actions cannot be undone, and the program is new and has been used on a single computer: back up important files first. It is not digitally signed, so check the SHA-256 listed in each [release](https://github.com/flviops/acelerador-windows/releases/latest). Not affiliated with Microsoft. If it helps you, you can [donate with PayPal](https://www.paypal.com/donate/?business=KS4RM7ZP3CCGA&no_recurring=0&currency_code=USD).
+Some actions cannot be undone, and the program is new and has been used on a single computer: back up important files first. It is not digitally signed, so check the SHA-256 listed in each [release](https://github.com/flviops/acelerador-pc/releases/latest). Not affiliated with Microsoft. If it helps you, you can [donate with PayPal](https://www.paypal.com/donate/?business=KS4RM7ZP3CCGA&no_recurring=0&currency_code=USD).

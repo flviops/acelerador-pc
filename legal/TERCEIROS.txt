@@ -1,6 +1,6 @@
-﻿COMPONENTES DE TERCEIROS DO ACELERADORWINDOWS
+﻿COMPONENTES DE TERCEIROS DO ACELERADOR PC
 
-O AceleradorWindows (© 2026 Flávio P Silva) usa os componentes abaixo, cada um
+O Acelerador PC (© 2026 Flávio P Silva) usa os componentes abaixo, cada um
 regido pela sua própria licença. Os textos estão na pasta "licencas", junto a
 este arquivo. Todos vão sem modificação.
 
