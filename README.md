@@ -46,6 +46,8 @@ Em **[Releases](https://github.com/flviops/acelerador-pc/releases/latest)**, esc
 
 **Aviso do Windows.** O programa não é assinado digitalmente, então o Windows pode mostrar *"O Windows protegeu o computador"*. Confira o SHA-256 do arquivo, publicado em cada versão, e clique em **Mais informações → Executar assim mesmo**.
 
+**Verificação por antivírus.** O instalador da versão 2.2.0 foi analisado no VirusTotal em 27/12/2026: **[veja o relatório](https://www.virustotal.com/gui/file/1f5f0dfc833091d5015b09f34487dbc03ae4995bcd855e9c5f5f3b441eca4f94)**. Dos 59 antivírus que o analisaram, 58 não acusaram nada, entre eles Microsoft, Kaspersky, ESET e Malwarebytes. Um, o DeepInstinct, o marcou como malicioso. Acreditamos que seja alarme falso, comum em instaladores novos e sem assinatura digital. O resultado pode mudar com o tempo; o relatório mostra o atual.
+
 Requisitos: Windows 11 de 64 bits. Não precisa instalar o .NET. A interface é só em português.
 
 ## Privacidade
@@ -71,4 +73,4 @@ Projeto independente, sem vínculo com a Microsoft. Windows é marca da Microsof
 
 Acelerador PC is a free Windows 11 tool that uninstalls programs and their leftovers, cleans junk files and manages startup items. **The interface is in Portuguese only.** It shows what it will do, acts only after you confirm, and logs every result.
 
-Some actions cannot be undone, and the program is new and has been used on a single computer: back up important files first. It is not digitally signed, so check the SHA-256 listed in each [release](https://github.com/flviops/acelerador-pc/releases/latest). Not affiliated with Microsoft. If it helps you, you can [donate with PayPal](https://www.paypal.com/donate/?business=KS4RM7ZP3CCGA&no_recurring=0&currency_code=USD).
+Some actions cannot be undone, and the program is new and has been used on a single computer: back up important files first. It is not digitally signed, so check the SHA-256 listed in each [release](https://github.com/flviops/acelerador-pc/releases/latest). [VirusTotal report](https://www.virustotal.com/gui/file/1f5f0dfc833091d5015b09f34487dbc03ae4995bcd855e9c5f5f3b441eca4f94) for the 2.2.0 installer: 1 of 59 engines (DeepInstinct) flagged it on 2026-12-27, which we believe is a false positive. Not affiliated with Microsoft. If it helps you, you can [donate with PayPal](https://www.paypal.com/donate/?business=KS4RM7ZP3CCGA&no_recurring=0&currency_code=USD).
