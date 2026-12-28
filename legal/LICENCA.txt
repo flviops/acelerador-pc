@@ -55,7 +55,11 @@ Ele usa a internet nestes casos:
   b) Atualizações de programas, quando você clica em "Procurar" ou atualiza: usa o
      WinGet, da Microsoft, com as regras dele;
   c) páginas que você manda abrir (fabricante, pesquisa, loja, doação): abrem no seu
-     navegador, com a política de privacidade de cada site.
+     navegador, com a política de privacidade de cada site;
+  d) versão nova do próprio programa: ao abrir, no máximo uma vez por dia, e quando
+     você usa Verificar atualizações, pergunta ao GitHub qual é a última versão, sem
+     enviar nada sobre você além do endereço IP, que toda conexão leva. A verificação
+     ao abrir se desliga em Opções. Baixar e instalar, só quando você pede.
 O histórico, os registros e as preferências ficam no seu computador, em
 %LOCALAPPDATA%\AceleradorWindows (na versão portátil, na pasta "dados", ao lado do
 programa). O que foi retirado com autorização de administrador fica guardado em
