@@ -48,12 +48,7 @@ Em **[Releases](https://github.com/flviops/acelerador-pc/releases/latest)**, esc
 
 **Aviso do Windows.** O programa não é assinado digitalmente, então o Windows pode mostrar *"O Windows protegeu o computador"*. Confira o SHA-256 do arquivo, publicado em cada versão, e clique em **Mais informações → Executar assim mesmo**.
 
-**Verificação por antivírus.** Versão 2.3.0, em 28/12/2026:
-
-- **[Versão portátil](https://www.virustotal.com/gui/file/c96e3828f01f8581339a85ef973e8cd5c5a0846f4d6d792448191428bf6384f7)**: nenhum dos 65 antivírus do VirusTotal acusou.
-- **[Instalador](https://www.virustotal.com/gui/file/b0874dd412dd5e8cdb3c645ead8fd815f9429bebe6114d57c3166e50f504fb2e)**: nenhum dos 68 antivírus do VirusTotal acusou.
-
-O resultado pode mudar com o tempo; os relatórios mostram o atual.
+**Verificação por antivírus.** O resultado da versão 2.3.1 no VirusTotal ainda não foi publicado. Enquanto isso, confira o SHA-256 do arquivo.
 
 Requisitos: Windows 11 de 64 bits. Não precisa instalar o .NET. A interface é só em português.
 
@@ -91,4 +86,4 @@ Projeto independente, sem vínculo com a Microsoft. Windows é marca da Microsof
 
 Acelerador PC is a free Windows 11 tool that uninstalls programs and their leftovers, cleans junk files and manages startup items. **The interface is in Portuguese only.** It shows what it will do, acts only after you confirm, and logs every result.
 
-Some actions cannot be undone, and the program is new and has been used on a single computer: back up important files first. It is not digitally signed, so check the SHA-256 listed in each [release](https://github.com/flviops/acelerador-pc/releases/latest). VirusTotal, version 2.3.0 (2026-12-28): [portable](https://www.virustotal.com/gui/file/c96e3828f01f8581339a85ef973e8cd5c5a0846f4d6d792448191428bf6384f7), 0 of 65 engines; [installer](https://www.virustotal.com/gui/file/b0874dd412dd5e8cdb3c645ead8fd815f9429bebe6114d57c3166e50f504fb2e), 0 of 68. When it opens, at most once a day, it asks GitHub whether there is a new version; nothing about you is sent beyond your IP address, and you can turn this off in Opções. Updates are downloaded and installed only when you ask. Found a problem? [Open an issue](https://github.com/flviops/acelerador-pc/issues/new); issues are public, so leave out personal data. Not affiliated with Microsoft. If it helps you, you can [donate with PayPal](https://www.paypal.com/donate/?business=KS4RM7ZP3CCGA&no_recurring=0&currency_code=USD).
+Some actions cannot be undone, and the program is new and has been used on a single computer: back up important files first. It is not digitally signed, so check the SHA-256 listed in each [release](https://github.com/flviops/acelerador-pc/releases/latest). VirusTotal results for version 2.3.1 are not published yet. When it opens, at most once a day, it asks GitHub whether there is a new version; nothing about you is sent beyond your IP address, and you can turn this off in Opções. Updates are downloaded and installed only when you ask. Found a problem? [Open an issue](https://github.com/flviops/acelerador-pc/issues/new); issues are public, so leave out personal data. Not affiliated with Microsoft. If it helps you, you can [donate with PayPal](https://www.paypal.com/donate/?business=KS4RM7ZP3CCGA&no_recurring=0&currency_code=USD).
